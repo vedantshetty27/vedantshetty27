@@ -34,6 +34,8 @@ I work across cybersecurity, digital forensics, and software engineering. My foc
 - **Forensics** · Evidence review and documentation
 - **Engineering** · Automation and infrastructure security
 
+When a quest needs reinforcements, I say **Arise**. Codex and other AI tools answer the call.
+
 ## Artifacts
 
 ![](assets/sections/artifacts.svg)
