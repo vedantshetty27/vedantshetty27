@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="352" viewBox="0 0 880 352" role="img" aria-labelledby="title desc">
+  <title id="title">The Shadow Monarch</title>
+  <desc id="desc">A silver wordmark sits opposite an angular crown suspended in a violet technical diagram.</desc>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#08090D"/>
+      <stop offset=".56" stop-color="#15121F"/>
+      <stop offset="1" stop-color="#08090D"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="73%" cy="47%" r="47%">
+      <stop stop-color="#7C3AED" stop-opacity=".29"/>
+      <stop offset=".53" stop-color="#7C3AED" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#38BDF8" stop-opacity=".8"/>
+      <stop offset=".43" stop-color="#7C3AED" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity=".69"/>
+    </linearGradient>
+    <linearGradient id="crown" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#E2E8F0"/>
+      <stop offset=".48" stop-color="#BCA6FC"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" x2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#38BDF8" stop-opacity=".8"/>
+      <stop offset=".58" stop-color="#7C3AED" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#BAA8DD" stroke-opacity=".11"/>
+      <circle cx="0" cy="0" r="1" fill="#BAA8DD" fill-opacity=".25"/>
+    </pattern>
+    <clipPath id="frame">
+      <path d="M22 1H856L879 24V330L858 351H24L1 328V22Z"/>
+    </clipPath>
+    <clipPath id="diagram">
+      <path d="M552 29H879V326H465V270Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#surface)" d="M0 0H880V352H0Z"/>
+    <path fill="url(#halo)" d="M0 0H880V352H0Z"/>
+    <path fill="url(#grid)" clip-path="url(#diagram)" d="M465 29H880V326H465Z"/>
+    <path d="M518 29H847L852 34V313L845 320H453" fill="none" stroke="#A389D2" stroke-opacity=".23"/>
+    <path d="M531 39H815L837 61V296L822 310H482" fill="none" stroke="#A389D2" stroke-opacity=".14"/>
+
+    <g transform="translate(654 168)">
+      <g fill="none" stroke="#BCA6FC">
+        <circle r="126" stroke-opacity=".24"/>
+        <circle r="116" stroke-opacity=".34" stroke-dasharray="1 8"/>
+        <circle r="105" stroke-opacity=".31"/>
+        <circle r="84" stroke-opacity=".16"/>
+        <path d="M0-103L103 0 0 103-103 0Z" stroke-opacity=".31"/>
+        <path d="M0-84L84 0 0 84-84 0Z" stroke-opacity=".18"/>
+        <path d="M-154 0H-91M91 0H154M0-145V-92M0 92V130" stroke-opacity=".3"/>
+        <path d="M-78-78l-20-20M78-78l20-20M-78 78l-20 20M78 78l20 20" stroke-opacity=".35"/>
+        <path d="M-126-3V3M126-3V3M-3-126H3M-3 126H3" stroke-opacity=".8"/>
+      </g>
+      <path d="M-111-60A126 126 0 0 1-63-109M104 71A126 126 0 0 1 56 113" fill="none" stroke="#38BDF8" stroke-opacity=".84" stroke-width="2"/>
+      <path d="M84-63A105 105 0 0 1 95-46M-101 29A105 105 0 0 0-89 57" fill="none" stroke="#7C3AED" stroke-width="2.5"/>
+      <path d="M-74-38l43 23L0-72l31 57 43-23-25 91H-49Z" fill="#08090D" fill-opacity=".6" stroke="#7C3AED" stroke-opacity=".25" stroke-width="7"/>
+      <path d="M-74-38l43 23L0-72l31 57 43-23-25 91H-49Z" fill="#15121F" fill-opacity=".92" stroke="url(#crown)" stroke-width="2.2"/>
+      <path d="M0-72V53H-49l18-68Z" fill="#7C3AED" fill-opacity=".24"/>
+      <path d="M0-72V53h49L31-15Z" fill="#38BDF8" fill-opacity=".11"/>
+      <path d="M-74-38L-25 28 0 53l25-25 49-66M-49 53l18-68M49 53L31-15M0-72V-28" fill="none" stroke="url(#crown)" stroke-opacity=".68"/>
+      <path d="M0-27L17 4 0 31-17 4Z" fill="#08090D" stroke="url(#crown)" stroke-width="1.4"/>
+      <path d="M0-12l9 16-9 15-9-15Z" fill="url(#crown)"/>
+      <path d="M-46 62h92" stroke="#7C3AED" stroke-width="2"/>
+      <g fill="#38BDF8">
+        <circle cx="-126" r="2.5"/>
+        <circle cx="126" r="2.5"/>
+        <circle cy="-126" r="2.5"/>
+      </g>
+      <circle cy="126" r="2.5" fill="#BCA6FC"/>
+    </g>
+
+    <path d="M46 100V66h31M48 276h37M792 276h29v-31" fill="none" stroke="#BCA6FC" stroke-opacity=".43"/>
+    <path d="M52 213H536M52 292H352" stroke="url(#sweep)"/>
+    <path d="M44 316h5m4 0h5m4 0h5m4 0h5" stroke="#38BDF8" stroke-opacity=".72"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+      <text x="53" y="117" fill="#38BDF8" font-size="20" font-weight="700" letter-spacing="4">m0n4rch</text>
+      <text x="49" y="157" fill="#C6B5EF" font-size="31" font-weight="700" letter-spacing="6">THE SHADOW</text>
+      <text x="46" y="202" fill="#E2E8F0" font-size="53" font-weight="700" letter-spacing="2">MONARCH</text>
+      <text x="53" y="248" fill="#E2E8F0" font-size="18" letter-spacing=".75">SECURITY / FORENSICS / ENGINEERING</text>
+    </g>
+  </g>
+  <path d="M22 1H856L879 24V330L858 351H24L1 328V22Z" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M1 58V22L22 1h58M800 351h58l21-21v-35" fill="none" stroke="url(#crown)" stroke-opacity=".68" stroke-width="2"/>
+</svg>

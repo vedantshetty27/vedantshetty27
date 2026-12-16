@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54" role="img" aria-labelledby="title">
+  <title id="title">System online</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: initialize 2.2s ease-out 1; }
+      @keyframes initialize {
+        0% { opacity: .2; }
+        38% { opacity: 1; }
+        60% { opacity: .6; }
+        100% { opacity: 1; }
+      }
+    }
+  </style>
+  <defs>
+    <linearGradient id="rail" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#38BDF8" stop-opacity=".7"/>
+      <stop offset=".68" stop-color="#7C3AED" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity=".72"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 1H865L879 15V39L865 53H15L1 39V14Z" fill="#15121F" stroke="url(#rail)" stroke-width="2"/>
+  <path d="M49 27H298l19-9h246l19 9h249" fill="none" stroke="url(#rail)" stroke-opacity=".65"/>
+  <path d="M311 27l10-5h238l10 5-10 5H321Z" fill="#08090D" stroke="#7C3AED" stroke-opacity=".76"/>
+  <g class="signal" fill="#38BDF8">
+    <path d="M327 25h36v4h-36Zm42 0h36v4h-36Zm42 0h36v4h-36Zm42 0h36v4h-36Zm42 0h36v4h-36Z"/>
+    <path d="M23 27l6-6 6 6-6 6Zm822 0 6-6 6 6-6 6Z"/>
+  </g>
+  <path d="M111 23v8m8-8v8m8-8v8m626-8v8m8-8v8m8-8v8" stroke="#BCA6FC" stroke-opacity=".45"/>
+</svg>
