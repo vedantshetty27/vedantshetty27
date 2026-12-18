@@ -42,9 +42,9 @@ FILLER = (
     "Security research and the infrastructure that makes defensive work repeatable. "
 )
 RECORDS = [
-    ("Won", "Cyberstorm CTF", "SIES Graduate School of Technology"),
-    ("Mentored", "Chakravyuha CTF", "Lokmanya Tilak College of Engineering"),
-    ("Taught", "Introduction to CTF", "Lokmanya Tilak College of Engineering"),
+    ("Won", "Cyberstorm CTF", "₹1,00,000 prize, GDG SIES GST"),
+    ("Certified", "CEH and CHFI", "EC-Council"),
+    ("Founded", "X’ploitathon", "The first CTF at SIES GST"),
 ]
 MONO = "ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace"
 
@@ -120,14 +120,14 @@ def main() -> None:
     }
     wide = narrow = ""
     for index, (verb, event, place) in enumerate(RECORDS):
-        x, y = (40, 296, 612)[index], 78 + index * 148
+        x, y = (40, 290, 598)[index], 78 + index * 148
         wide += display.draw(verb, x, 98, 50, "#FFFFFF")
         wide += text.draw(event, x + 1, 142, 24, "#FFFFFF")
         wide += text.draw(place, x + 1, 168, 13.5, "#E4D9FB")
         narrow += display.draw(verb, 24, y, 60, "#FFFFFF")
         narrow += text.draw(event, 26, y + 36, 27, "#FFFFFF")
         narrow += text.draw(place, 26, y + 62, 19, "#E4D9FB")
-    title = "Won Cyberstorm CTF, mentored Chakravyuha CTF, taught Introduction to CTF"
+    title = "Won Cyberstorm CTF, certified CEH and CHFI, founded X’ploitathon"
     files["record"] = svg(880, 204, title, "#6D28D9", wide)
     files["record-mobile"] = svg(440, 464, title, "#6D28D9", narrow)
     for name, content in files.items():

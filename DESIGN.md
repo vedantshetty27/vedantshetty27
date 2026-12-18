@@ -1,6 +1,6 @@
 # Profile Design
 
-The header is a working hex dump. The violet bytes form the Monarch crown and decode to a message, so the decoration is also a small CTF challenge. A solid violet panel carries the CTF record.
+The header is a working hex dump. The violet bytes form the Monarch crown and decode to a message, so the decoration is also a small CTF challenge. A solid violet panel carries the track record.
 
 ## Palette
 

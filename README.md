@@ -31,18 +31,18 @@ echo "59 6f" | xxd -r -p
 | **Build** | Security tooling, automation, and hardened servers and infrastructure |
 | **Teach** | CTF mentoring, introductory seminars, and a cybersecurity course I'm designing |
 
-## Capture the flag
+## Track record
 
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banners/record-mobile.svg">
-  <img src="assets/banners/record.svg" width="100%" alt="Won Cyberstorm CTF. Mentored Chakravyuha CTF. Taught Introduction to CTF.">
+  <img src="assets/banners/record.svg" width="100%" alt="Won Cyberstorm CTF. Certified CEH and CHFI. Founded X’ploitathon, the first CTF at SIES GST.">
 </picture>
 </p>
 
-- **Cyberstorm** was recorded by SIES Graduate School of Technology in its [college report](https://siesgst.edu.in/images/SiesGST%20final%20pdf-30th%20June.pdf#page=32).
-- **Chakravyuha** was a national-level event. I mentored the student team behind it.
-- **Introduction to CTF** was a February 2025 seminar, delivered with PODS Technology Solutions.
+- **Cyberstorm CTF** · Winner of the event organized by GDG SIES GST, with a cash prize of ₹1,00,000. [College report](https://siesgst.edu.in/images/SiesGST%20final%20pdf-30th%20June.pdf#page=32)
+- **CEH and CHFI** · Certified Ethical Hacker and Computer Hacking Forensic Investigator, both from EC-Council.
+- **X’ploitathon** · I founded the first CTF event held at SIES Graduate School of Technology.
 
 ## Background
 
