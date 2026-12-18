@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-labelledby="title desc">
+  <title id="title">Vedant Shetty</title>
+  <desc id="desc">Cybersecurity, digital forensics, and software engineering. A small angular crown sits on the right.</desc>
+  <rect x=".5" y=".5" width="879" height="219" rx="12" fill="#0F1117" stroke="#30363D"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="48" y="108" fill="#F1F5F9" font-size="64" font-weight="600" letter-spacing="-1">Vedant Shetty</text>
+    <text x="50" y="158" fill="#A9B4C4" font-size="26">Cybersecurity, forensics, and engineering</text>
+  </g>
+  <g transform="translate(756 120)" fill="none" stroke="#A78BFA" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M-74-38l43 23L0-72l31 57 43-23-25 91H-49Z"/>
+    <path d="M0-27L17 4 0 31-17 4Z" fill="#A78BFA"/>
+  </g>
+</svg>

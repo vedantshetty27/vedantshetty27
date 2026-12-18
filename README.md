@@ -1,68 +1,29 @@
-![The Shadow Monarch wordmark and an angular crown within a violet targeting ring](assets/banners/monarch-header.svg)
+![Vedant Shetty. Cybersecurity, forensics, and engineering.](assets/banners/profile-header.svg)
 
-# Vedant Shetty
+I work across cybersecurity, digital forensics, and software engineering at **Kalpinox Private Limited**. My focus is security research and the infrastructure that makes defensive work repeatable.
 
-## System Initialization
+[Website](https://vedant.kalpinox.com/) · [LinkedIn](https://in.linkedin.com/in/vedantshetty) · [Kalpinox](https://kalpinox.com/)
 
-![](assets/animations/system-init.svg)
+## Expertise
 
-I work across cybersecurity, digital forensics, and software engineering. My focus is security research and the infrastructure that makes defensive work repeatable.
+| Area | What I do |
+| --- | --- |
+| **Security research** | Threat intelligence and investigative analysis |
+| **Digital forensics** | Evidence review and documentation |
+| **Engineering** | Security tooling, automation, and infrastructure security |
 
-[Research & projects](#artifacts) · [CTF records](#dungeon-records) · [Contact](#communication-channels)
+## Selected work
 
-## Player Status
+**[Kalpinox website](https://kalpinox.com/)** · A team-built public site. I helped bring it online, including domain and hosting setup.
 
-![](assets/sections/player-status.svg)
+## Recognition and teaching
 
-**Alias** · `m0n4rch`  
-**Affiliation** · Kalpinox Private Limited  
-**Focus** · Security research, digital forensics, and infrastructure
+- **Winner, Cyberstorm CTF** · Recorded by SIES Graduate School of Technology. [College report](https://siesgst.edu.in/images/SiesGST%20final%20pdf-30th%20June.pdf#page=32)
+- **Mentor, Chakravyuha CTF** · Guided the student team behind the national-level event at Lokmanya Tilak College of Engineering.
+- **Speaker, Introduction to CTF** · Delivered an introductory seminar at Lokmanya Tilak College of Engineering with PODS Technology Solutions in February 2025.
 
-## Skill Tree
+## Current focus
 
-![](assets/sections/skill-tree.svg)
-
-- **Investigate** · Cybersecurity research and digital forensics
-- **Build** · Software engineering and security tooling
-- **Operate** · Infrastructure and defensive security
-
-## Shadow Arsenal
-
-![](assets/sections/shadow-arsenal.svg)
-
-- **Research** · Threat intelligence and investigative analysis
-- **Forensics** · Evidence review and documentation
-- **Engineering** · Automation and infrastructure security
-
-When a quest needs reinforcements, I say **Arise**. My shadows answer the call.
-
-## Artifacts
-
-![](assets/sections/artifacts.svg)
-
-- **Kalpinox website** · A team-built public site. I helped bring it online, including domain and hosting setup. [Visit Kalpinox](https://kalpinox.com/)
-- **Shadow Monarch profile** · The original vector identity and public metrics pipeline behind this page. [Design system](DESIGN.md) · [Metrics source](scripts/update_metrics.py)
-
-## Dungeon Records
-
-- **Cyberstorm CTF** · Winner, as recorded by SIES Graduate School of Technology. [College report](https://siesgst.edu.in/images/SiesGST%20final%20pdf-30th%20June.pdf#page=32)
-- **Chakravyuha CTF** · Mentored the student team behind the national-level event at Lokmanya Tilak College of Engineering. [Event account](https://in.linkedin.com/in/vedantshetty)
-- **Introduction to CTF** · Delivered an introductory seminar at Lokmanya Tilak College of Engineering with PODS Technology Solutions in February 2025. [Seminar account](https://in.linkedin.com/in/vedantshetty)
-
-## Active Quests
-
-- Document repeatable security research and forensic workflows.
-- Build small defensive tools and publish the ones I can share.
-- Explore ways to make infrastructure easier to secure and audit.
-
-## System Metrics
-
-![GitHub metrics panel for owned public repositories and stars received](assets/sections/system-metrics.svg)
-
-Counts cover owned, non-fork public repositories. Dashes indicate the first refresh is pending. GitHub Actions checks weekly.
-
-## Communication Channels
-
-[LinkedIn](https://in.linkedin.com/in/vedantshetty) · [Kalpinox](https://kalpinox.com/)
-
-![ARISE](assets/animations/arise.svg)
+- Documenting repeatable security research and forensic workflows
+- Building small defensive tools and publishing the ones I can share
+- Making infrastructure easier to secure and audit
