@@ -43,7 +43,7 @@ FILLER = (
 )
 RECORDS = [
     ("Won", "Cyberstorm CTF", "₹1,00,000 prize, GDG SIES GST"),
-    ("Certified", "CEH and CHFI", "EC-Council"),
+    ("Taught", "CEH and CHFI", "My students earned the certifications"),
     ("Founded", "X’ploitathon", "The first CTF at SIES GST"),
 ]
 MONO = "ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace"
@@ -127,7 +127,7 @@ def main() -> None:
         narrow += display.draw(verb, 24, y, 60, "#FFFFFF")
         narrow += text.draw(event, 26, y + 36, 27, "#FFFFFF")
         narrow += text.draw(place, 26, y + 62, 19, "#E4D9FB")
-    title = "Won Cyberstorm CTF, certified CEH and CHFI, founded X’ploitathon"
+    title = "Won Cyberstorm CTF, taught CEH and CHFI students, founded X’ploitathon"
     files["record"] = svg(880, 204, title, "#6D28D9", wide)
     files["record-mobile"] = svg(440, 464, title, "#6D28D9", narrow)
     for name, content in files.items():

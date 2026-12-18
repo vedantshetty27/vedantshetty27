@@ -36,12 +36,12 @@ echo "59 6f" | xxd -r -p
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banners/record-mobile.svg">
-  <img src="assets/banners/record.svg" width="100%" alt="Won Cyberstorm CTF. Certified CEH and CHFI. Founded X’ploitathon, the first CTF at SIES GST.">
+  <img src="assets/banners/record.svg" width="100%" alt="Won Cyberstorm CTF. Taught CEH and CHFI students who earned the certifications. Founded X’ploitathon, the first CTF at SIES GST.">
 </picture>
 </p>
 
 - **Cyberstorm CTF** · Winner of the event organized by GDG SIES GST, with a cash prize of ₹1,00,000. [College report](https://siesgst.edu.in/images/SiesGST%20final%20pdf-30th%20June.pdf#page=32)
-- **CEH and CHFI** · Certified Ethical Hacker and Computer Hacking Forensic Investigator, both from EC-Council.
+- **CEH and CHFI** · I taught students for EC-Council’s Certified Ethical Hacker and Computer Hacking Forensic Investigator exams, and they went on to earn the certifications.
 - **X’ploitathon** · I founded the first CTF event held at SIES Graduate School of Technology.
 
 ## Background
