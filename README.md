@@ -35,8 +35,8 @@ echo "59 6f" | xxd -r -p
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/banners/record-mobile.svg">
-  <img src="assets/banners/record.svg" width="100%" alt="Won Cyberstorm CTF. Taught CEH and CHFI students who earned the certifications. Founded X’ploitathon, the first CTF at SIES GST.">
+  <source media="(max-width: 600px)" srcset="assets/banners/track-record-mobile.svg">
+  <img src="assets/banners/track-record.svg" width="100%" alt="Won Cyberstorm CTF. Taught CEH and CHFI students who earned the certifications. Founded X’ploitathon, the first CTF at SIES GST.">
 </picture>
 </p>
 

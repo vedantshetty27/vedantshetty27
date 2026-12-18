@@ -128,8 +128,8 @@ def main() -> None:
         narrow += text.draw(event, 26, y + 36, 27, "#FFFFFF")
         narrow += text.draw(place, 26, y + 62, 19, "#E4D9FB")
     title = "Won Cyberstorm CTF, taught CEH and CHFI students, founded X’ploitathon"
-    files["record"] = svg(880, 204, title, "#6D28D9", wide)
-    files["record-mobile"] = svg(440, 464, title, "#6D28D9", narrow)
+    files["track-record"] = svg(880, 204, title, "#6D28D9", wide)
+    files["track-record-mobile"] = svg(440, 464, title, "#6D28D9", narrow)
     for name, content in files.items():
         (OUTPUT / f"{name}.svg").write_text(content, encoding="utf-8", newline="\n")
 
